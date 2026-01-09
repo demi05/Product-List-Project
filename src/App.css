@@ -25,6 +25,7 @@
   display: flex;
   align-items: center;
   gap: 10px;
+  font-family: "Arial", sans-serif;
 }
 
 .nav-actions {
